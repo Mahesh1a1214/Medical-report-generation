@@ -1,0 +1,30 @@
+# Core Web UI & Visualization
+streamlit>=1.57.0
+altair>=5.0.0
+matplotlib>=3.9.0
+pandas>=2.2.0
+numpy>=2.0.0
+
+# Deep Learning & Medical Imaging
+torch>=2.10.0
+torchvision>=0.25.0
+torchxrayvision>=1.5.7
+opencv-python>=4.10.0
+pillow>=10.0.0,<13.0.0
+scikit-image>=0.24.0
+scikit-learn>=1.5.0
+
+# RAG, Embeddings & Generative AI
+langchain>=1.0.0
+langchain-community>=0.4.0
+langchain-text-splitters>=1.0.0
+faiss-cpu>=1.10.0
+sentence-transformers>=3.0.0
+transformers>=4.45.0
+google-genai>=1.0.0
+openai>=1.50.0
+
+# PDF Generation, Config & Testing
+reportlab>=4.0.0,<5.0.0
+python-dotenv>=1.0.0
+pytest>=8.0.0

@@ -1,0 +1,27 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Secrets & Local Config
+.env
+.streamlit/secrets.toml
+
+# Local Runtime Data & Generated Artifacts
+models/weights/
+data/medical_genai.db
+data/faiss_index/
+data/uploads/
+data/exports/
+*.db
+*.sqlite
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
